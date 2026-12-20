@@ -1,5 +1,5 @@
 
-AI Knowledge Assistant
+AI Smart Assistant
 
 Project Overview
 
