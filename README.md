@@ -25,7 +25,7 @@ Project Workflow
 
 Project File
 
-- "Task_1_AI_Knowledge_Assistant.ipynb"
+- "Task_1_AI_Smart_Assistant.ipynb"
 
 Objective
 
